@@ -1,6 +1,6 @@
 # Program to count number of lines in this file
 # Opening a file
-file = open("Codingal.txt","r")
+file = open("a4.py","r")
 Counter = 0
 
 # Reading from file
